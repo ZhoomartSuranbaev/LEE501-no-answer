@@ -1,0 +1,109 @@
+﻿no,language,index_id,correct_topic,reason,answer_2024
+1,Kyrgyz,906,science/technology,language,"I'm sorry, but I couldn't understand the language of the news article you provided. Can you please provide the article in English or specify the topic?"
+2,Kyrgyz,1360,science/technology,language,"I'm sorry, but I am unable to understand the language you used. Can you please provide the text in English?"
+3,Kyrgyz,1430,science/technology,language,"I'm sorry, but I am unable to understand the language you are using. Could you please provide the text in English?"
+4,Kyrgyz,459,science/technology,language,"This text appears to be in Kyrgyz language and it is not clear what the content is about. Therefore, I am unable to categorize it into any specific news category."
+5,Kyrgyz,1519,science/technology,language,"I'm sorry, but I am unable to understand the language you used. Could you please provide the text in English?"
+6,Kyrgyz,1338,science/technology,language,"I'm sorry, but I am unable to understand the language you have used. Could you please provide the article or a brief summary in English so that I can assist you in categorizing it?"
+7,Kyrgyz,1432,science/technology,language,"I'm sorry, but I am unable to understand the language you have used. Could you please provide the text in English so that I can assist you?"
+8,Kyrgyz,373,science/technology,language,"I'm sorry, but I am unable to understand the language you used. Could you please provide the text in English so that I can assist you?"
+9,Kyrgyz,1234,science/technology,language,"I'm sorry, but I am unable to understand the language you have used. Can you please provide the information in English?"
+10,Kyrgyz,780,science/technology,unclear,"I'm sorry, but I couldn't categorize the news article based on the provided text. Could you please provide more information or context about the article?"
+11,Kyrgyz,603,science/technology,language,"I'm sorry, but I am unable to understand the language you used. Can you please provide the text in English?"
+12,Kyrgyz,1518,science/technology,language,"I'm sorry, but I am unable to understand the language you used in your query. Can you please provide the information in English?"
+13,Kyrgyz,1589,science/technology,not_news,This is not a piece of news. It appears to be a statement or description in a different language.
+14,Kyrgyz,1558,science/technology,language,"I'm sorry, but I am unable to understand the language of the text you provided. Can you please provide the text in English or specify the category you would like me to categorize the news article in?"
+15,Kyrgyz,1429,science/technology,not_news,"This piece of text does not appear to be a news article. It seems to be a statement about a specific format, possibly related to photography."
+16,Kyrgyz,628,science/technology,language,"I'm sorry, but I am unable to understand the language you have used. Can you please provide the text in English?"
+17,Kyrgyz,1366,science/technology,language,"I'm sorry, but I am unable to understand the language you have used. Can you please provide the article in English or specify the category of the news article?"
+18,Kyrgyz,779,science/technology,language,"I'm sorry, but I am unable to understand the language you used in your response. Can you please provide the article or a brief summary in English so that I can categorize it for you?"
+19,Kyrgyz,1840,travel,language,"I'm sorry, but I am unable to understand the language you have used. Could you please provide the text in English?"
+20,Kyrgyz,828,travel,language,"This text appears to be in Kyrgyz language. Unfortunately, I am only able to categorize news articles in English. If you provide a translation of the text, I would be happy to assist you in categorizing the news article."
+21,Kyrgyz,818,travel,language,"I'm sorry, but I am unable to understand the language you used. Could you please provide the text in English?"
+22,Kyrgyz,978,travel,unclear,"Кечиресиз, мен сиздин суроолорунуздагы маалыматларды түшүндүрүп бербейм. Бирок сиз менен толук маалымат берсеңиз, мен сизге жардам көрсөтөмөн."
+23,Kyrgyz,765,travel,language,"I'm sorry, but I am not able to understand the language you have used. Could you please provide the text in English?"
+24,Kyrgyz,823,travel,language,"I apologize, but I am unable to understand the language you used in your message. Could you please provide the text in English or clarify your question?"
+25,Kyrgyz,822,travel,other,"This text appears to be in Kyrgyz language. However, based on the translation provided, it does not seem to be a specific news article but rather a statement about the challenges of gathering regular news articles and categorizing them based on various topics such as science/technology, travel, politics, sports, health, or geography."
+26,Kyrgyz,1820,travel,language,"I apologize, but I am unable to understand the language you used in your response. Could you please provide the text in English?"
+27,Kyrgyz,814,travel,language,"I'm sorry, but I am unable to understand the language you used. Could you please provide the text in English?"
+28,Kyrgyz,1801,travel,language,"I'm sorry, but I am unable to understand the language you used. Could you please provide the text in English?"
+29,Kyrgyz,931,travel,language,"I'm sorry, but I am unable to understand the language you used. Could you please provide the text in English or clarify your question?"
+30,Kyrgyz,677,travel,not_in_list,"This text appears to be written in Kyrgyz, and it is difficult to determine the exact topic without translation. However, based on the provided options, it does not seem to be related to science/technology, travel, politics, sports, health, or geography."
+31,Kyrgyz,1932,travel,not_in_list,"This piece of news seems to be related to business or economics, as it discusses the process of buying and selling goods and the need for advertising."
+32,Kyrgyz,300,politics,not_news,This piece of text does not seem to be a news article. It appears to be written in a different language and does not provide any specific information about a news topic.
+33,Kyrgyz,489,politics,not_in_list,This piece of news does not fall under any of the given categories. It appears to be written in Russian and discusses events related to Poland and communism.
+34,Kyrgyz,1413,politics,language,"I'm sorry, but I am unable to understand the language you used. Can you please provide the text in English so that I can assist you?"
+35,Kyrgyz,1161,politics,language,"I'm sorry, but I am unable to understand the language you used. Could you please provide the text in English?"
+36,Kyrgyz,1440,politics,not_news,"This piece of text does not appear to be a news article. It seems to be written in a different language and does not provide any specific information related to science/technology, travel, politics, sports, health, or geography."
+37,Kyrgyz,6,sports,language,"I'm sorry, but I am unable to understand the language you have used. Could you please provide the text in English?"
+38,Kyrgyz,1149,sports,language,"I'm sorry, but I couldn't categorize the news article based on the provided text. It appears to be in a different language. Please provide an article in English, and I'll be happy to assist you in categorizing it."
+39,Kyrgyz,1853,sports,language,"I'm sorry, but I am unable to understand the language you have used. Can you please provide the text in English?"
+40,Kyrgyz,158,sports,language,"I'm sorry, but I am unable to understand the language you have used. Could you please provide the text in English?"
+41,Kyrgyz,78,sports,unclear,"Based on the provided text, it is not clear which category this news article falls into."
+42,Kyrgyz,1238,sports,language,"I apologize, but I am unable to understand the language you have used. Could you please provide the article or a brief summary in English so that I can categorize it for you?"
+43,Kyrgyz,803,health,language,"I'm sorry, but I am unable to understand the language you have used. Could you please provide the text in English?"
+44,Kyrgyz,564,health,language,"I apologize, but I am unable to understand the language you have used. Could you please provide the text in English or specify the category you would like me to classify the news article into?"
+45,Kyrgyz,1482,health,language,"This piece of text appears to be in Kyrgyz language. As an AI language model, I am unable to understand the content or categorize it accurately without a translation. Please provide a translation of the text, and I will be happy to assist you in categorizing the news article."
+46,Kyrgyz,1226,health,language,"I'm sorry, but I couldn't understand the language you used in your question. Could you please rephrase it in English?"
+47,Kyrgyz,1526,health,language,"I'm sorry, but I couldn't understand the language you used. Can you please provide the text in English?"
+48,Kyrgyz,510,health,not_in_list,This is a piece of news regarding education or parenting.
+49,Kyrgyz,495,health,not_in_list,"This piece of news seems to be regarding history or ancient civilizations, specifically about Emperor Augustus and the creation of the first medical corps in ancient Rome."
+50,Kyrgyz,1279,health,unclear,"Based on the given text, it is not clear which category this news article falls under. Could you please provide more information or context about the article?"
+51,Kyrgyz,1576,health,language,"I apologize, but I am unable to understand the language you have used. Could you please provide the text in English?"
+52,Kyrgyz,1187,entertainment,not_in_list,"This piece of news seems to be related to ""arts/culture"" as it mentions artists and theaters."
+53,Kyrgyz,1221,entertainment,language,"I'm sorry, but I am unable to understand the language you provided. Could you please provide the text in English or clarify the category you are asking about?"
+54,Kyrgyz,1791,entertainment,unclear,"I'm sorry, but I couldn't categorize the news article based on the provided text. Could you please provide more information or context about the article?"
+55,Kyrgyz,38,entertainment,language,"I'm sorry, but I am unable to understand the language you used. Can you please provide the text in English?"
+56,Kyrgyz,414,entertainment,language,"I'm sorry, but I am unable to understand the language you are using. Can you please provide the text in English?"
+57,Kyrgyz,39,entertainment,language,"I'm sorry, but I am unable to understand the language you have used. Could you please provide the text in English?"
+58,Kyrgyz,480,entertainment,not_news,"This text appears to be written in Kyrgyz, and it does not seem to be a news article. It is discussing the ability to obtain musical instruments through a quick and convenient process."
+59,Kyrgyz,1898,entertainment,language,"I'm sorry, but I am unable to understand the language you have used. Could you please provide the text in English so that I can assist you?"
+60,Kyrgyz,344,entertainment,language,"I'm sorry, but I am unable to understand the language you have used. Could you please provide the article or a brief summary in English so that I can categorize it for you?"
+61,Kyrgyz,1209,entertainment,language,"I'm sorry, but I am unable to understand the language of the text you provided. Could you please provide the text in English or specify the category you are asking about?"
+62,Kyrgyz,309,entertainment,not_in_list,This is a piece of news regarding a cultural event or celebration.
+63,Kyrgyz,1903,geography,language,"I'm sorry, but I am unable to understand the language you have used. Could you please provide the text in English?"
+64,Kyrgyz,1459,geography,language,"I'm sorry, but I am unable to understand the language you have used. Can you please provide the text in English so that I can assist you?"
+65,Kyrgyz,1649,geography,language,"I'm sorry, but I am unable to understand the language you used. Could you please provide the text in English?"
+66,Kyrgyz,1731,geography,language,"I'm sorry, but I am unable to understand the language you have used. Can you please provide the text in English or specify the category you would like me to categorize the news article in?"
+67,Kyrgyz,1457,geography,language,"I'm sorry, but I am unable to understand the language you have used. Could you please provide the text in English or specify the category you would like me to categorize the news article into?"
+68,Turkish,906,science/technology,not_news,"Based on the provided text, it does not appear to be a news article. It seems to be a statement or opinion related to web proxies and their advantages over other methods. Therefore, it does not fit into any specific news category such as science/technology, travel, politics, sports, health, or geography."
+69,Turkish,452,science/technology,not_news,This statement does not appear to be a news article. It seems to be a statement about interactive design and the need to reassess assumptions about media production and learn to think non-linearly.
+70,Turkish,1360,science/technology,not_news,This piece of text does not appear to be a news article. It seems to be a sentence in Turkish describing the composition of a lion pride.
+71,Turkish,1430,science/technology,not_news,"This statement does not appear to be a news article. It seems to be a statement about the aspect ratio of a certain format. Therefore, it does not fall into any of the given categories."
+72,Turkish,1555,science/technology,not_news,This piece of text does not seem to be a news article. It appears to be a statement about the historical use of wooden railroads and their benefits in terms of speed and carrying capacity.
+73,Turkish,462,science/technology,not_news,"Bu cümle bir haber makalesiyle ilgili bir bilgi içermiyor. Bu nedenle, bu cümle herhangi bir kategoriye ait olmayabilir."
+74,Turkish,404,science/technology,not_in_list,This piece of news seems to be related to history or military rather than any of the given categories.
+75,Turkish,604,science/technology,not_news,This statement does not appear to be a news article. It seems to be a scientific statement about the physical and chemical properties of matter.
+76,Turkish,1338,science/technology,not_news,This statement does not appear to be a news article. It seems to be a general statement about gold's malleability and ability to be shaped into various forms.
+77,Turkish,1432,science/technology,not_news,"This piece of text does not seem to be a news article. It appears to be a statement about the ""rule of thirds"" in photography, which is a technique used to create visually appealing and balanced compositions."
+78,Turkish,603,science/technology,not_news,"This statement does not appear to be a news article. It seems to be a scientific fact about the molecular structure of matter, specifically referring to the states of matter (gas, liquid, solid)."
+79,Turkish,1589,science/technology,not_news,This piece of text does not appear to be a news article. It seems to be a general statement about experiments and observations in scientific research.
+80,Turkish,628,science/technology,not_news,This text does not appear to be a news article. It seems to be a statement about people who have a certain thinking style.
+81,Turkish,1366,science/technology,not_news,This is not a piece of news. It appears to be a statement about ocelots and their hunting behavior.
+82,Turkish,1840,travel,not_news,"I'm sorry, but the provided text does not seem to be a news article. It appears to be a sentence in Turkish discussing potential safety issues related to horse riding."
+83,Turkish,1801,travel,not_in_list,This piece of news does not fall under any of the given categories. It appears to be a statement about snowstorms and their potential impact on individuals.
+84,Turkish,677,travel,not_news,This statement does not appear to be a news article. It seems to be a general statement about visa requirements and costs varying from country to country.
+85,Turkish,1932,travel,not_news,This statement does not seem to be a news article. It appears to be a general statement about the lack of discounts for business or first-class seats on direct flights.
+86,Turkish,956,travel,named,"Bu cümle Türkçe olduğu için tam olarak anlamını çıkaramadım, ancak ""Afrika dışındaki tüm bu yerler için ek vize, çıkış vergisi, kara yolculuğu vb. ek giderlerini eklemeyi unutmayın."" ifadesi seyahatle ilgili bir konuyu işaret ediyor gibi görünüyor."
+87,Turkish,1317,sports,not_in_list,"This piece of news does not fall under any of the given categories. It appears to be a quote from someone named Tommy Dreamer, discussing a person named Luna."
+88,Turkish,1149,sports,not_news,This piece of text does not appear to be a news article. It seems to be describing a personal experience or event rather than reporting on a specific topic.
+89,Turkish,1853,sports,not_news,This piece of text does not appear to be a news article. It seems to be a sentence in Turkish discussing the conditions and speed of cross-country skiing.
+90,Turkish,78,sports,not_in_list,"Based on the provided text, it does not appear to be a news article related to any of the given categories. It seems to be a sentence mentioning the names of places or locations, but it does not provide any specific information or context to determine the category."
+91,Turkish,564,health,not_news,This sentence does not appear to be a news article. It seems to be a statement or opinion about the effects of regularly engaging in physical activities.
+92,Turkish,511,health,not_in_list,This is a piece of news regarding psychology or child behavior.
+93,Turkish,1526,health,language,"I apologize, but I am unable to understand the language you used. Can you please provide the text in English so that I can assist you?"
+94,Turkish,510,health,not_news,"This is not a piece of news. It seems to be a statement about the difficulties children in Deb focus on school assignments and their preferences for activities like playing games, watching cartoons, and writing sentences without punctuation marks."
+95,Turkish,495,health,not_in_list,"This is a piece of news regarding history or ancient civilizations, specifically about the hiring of doctors by Emperor Augustus and the establishment of the first Roman Medical Corps."
+96,Turkish,997,health,named,"Bu haber, sağlık kategorisine dahil edilebilir."
+97,Turkish,1187,entertainment,not_in_list,"Based on the provided sentence, it does not appear to be a piece of news related to science/technology, travel, politics, sports, health, or geography. It seems to describe a situation related to theater or performing arts."
+98,Turkish,1791,entertainment,named,"Bu cümle Türkçe olduğu için tam olarak anlamlandıramıyorum, ancak ""müzikle ilgili bir kamp alanına gitmek"" gibi bir konuyu içerdiği anlaşılıyor. Bu, ""gezi"" veya ""eğlence"" kategorisine girebilir."
+99,Turkish,38,entertainment,not_news,"This sentence does not appear to be a news article. It seems to be a description or explanation of a program or book that focuses on different themes and explores them through various stories. Therefore, it does not fall into any of the given categories of news articles."
+100,Turkish,414,entertainment,not_in_list,"This is a piece of news regarding literature or arts, not any of the categories you mentioned."
+101,Turkish,480,entertainment,not_news,This statement does not appear to be a news article. It seems to be a random fact about playing the accordion.
+102,Turkish,1898,entertainment,unclear,"Based on the provided text, it is not possible to determine the category of the news article. The text appears to be in Turkish and does not provide any specific information related to science/technology, travel, politics, sports, health, or geography."
+103,Turkish,1209,entertainment,not_news,"This sentence does not appear to be a news article. It seems to be a sentence about someone named Simon who has worked in various positions before the Simpsons. Therefore, it does not fall into any of the given categories."
+104,Turkish,309,entertainment,not_in_list,This piece of news does not fall into any of the given categories. It seems to be a personal event or a social gathering.
+105,Turkish,1459,geography,not_news,"This piece of text does not appear to be a news article. It seems to be a statement about the limited visibility and audibility from inside a cave, rather than a specific news topic."
+106,Turkish,326,geography,unclear,This statement does not provide enough information to categorize the news article.
+107,Turkish,1649,geography,not_news,"This sentence does not appear to be a news article. It seems to be a Turkish sentence that translates to ""Maria's is thinner underneath and thicker in mountainous areas."" It does not fit into any specific news category."
+108,Turkish,131,travel,not_in_list,"This piece of news seems to be related to transportation or logistics, as it mentions the addition of 300 train cars to reduce overcrowding."
