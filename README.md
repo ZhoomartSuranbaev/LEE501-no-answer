@@ -8,8 +8,9 @@ Zhoomart Suranbaev, Kyrgyz-Turkish Manas University, course LEE-501, December 20
 | File | Content |
 |---|---|
 | `paper_numbers.ipynb` | Calculates our numbers, Tables III to VII and Fig. 1. The results are saved in the file. Numbers from other studies are cited in the paper |
-| `experiment_qwen3.ipynb` | Asks Qwen3-4B both questions about 204 Kyrgyz and 204 Turkish sentences |
-| `qwen3_answers.csv` | The answers of Qwen3-4B from this experiment |
+| `experiment_qwen3.ipynb` | First experiment: asks Qwen3-4B the 2024 question and the 2025 question about 204 Kyrgyz and 204 Turkish sentences |
+| `experiment_examples.ipynb` | Second experiment: the 2024 question after three solved examples, and with six topics instead of seven |
+| `qwen3_answers.csv` | The answers of Qwen3-4B from both experiments |
 | `labels_first.csv` | 108 GPT-3.5 answers from 2024 that name no topic, with the author's reason for each |
 | `labels_second.csv` | 40 of these answers with the label of a second person |
 
@@ -19,7 +20,7 @@ Reasons: `language` (the language is not understood), `not_news` (the text is no
 
 1. Open `paper_numbers.ipynb` in Google Colab and upload `qwen3_answers.csv` next to it.
 2. Choose Runtime → Run all. It takes two or three minutes and needs no GPU.
-3. `experiment_qwen3.ipynb` needs a GPU (T4 is enough) and 10 to 20 minutes.
+3. The two experiment notebooks need a GPU (T4 is enough) and 10 to 20 minutes each.
 
 ## Sources and licences
 
@@ -30,4 +31,4 @@ Reasons: `language` (the language is not understood), `not_news` (the text is no
 
 ## Labels and experiment
 
-The author made the labels in `labels_first.csv` and ran the experiment. A second person made the labels in `labels_second.csv`.
+The author made the labels in `labels_first.csv` and ran both experiments. A second person made the labels in `labels_second.csv`.
